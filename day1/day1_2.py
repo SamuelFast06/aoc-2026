@@ -1,11 +1,11 @@
-from util.aoc_util import read_in
+from util.aoc_util import in_lines
 import numpy as np
 
-lines = read_in()
+in_lines = in_lines()
 
 d = dict()
 
-for line in lines:
+for line in in_lines:
     try:
         d[int(line)] += 1
     except:

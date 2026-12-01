@@ -1,6 +1,6 @@
 filename = "in.txt"
 
-def read_in():
+def in_lines():
     with open(filename) as f:
         lines = f.readlines()
 
