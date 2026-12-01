@@ -33,9 +33,9 @@
 
 | Day | Part 1 | Part 2 | Solution |
 |:---|:---:|:---:|:---|
-| [Day 01](https://adventofcode.com/2026/day/1) | ⭐ | ⭐ | — |
-| [Day 02](https://adventofcode.com/2026/day/2) | ☆ | ☆ | — |
-| [Day 03](https://adventofcode.com/2026/day/3) | ☆ | ☆ | — |
+| [Day 01](https://adventofcode.com/2026/day/1) | ⭐ | ⭐ | [View solution](./day1/) |
+| [Day 02](https://adventofcode.com/2026/day/2) | ☆ | ☆ | [View solution](./day2/) |
+| [Day 03](https://adventofcode.com/2026/day/3) | ☆ | ☆ | [View solution](./day3/) |
 | [Day 04](https://adventofcode.com/2026/day/4) | ☆ | ☆ | — |
 | [Day 05](https://adventofcode.com/2026/day/5) | ☆ | ☆ | — |
 | [Day 06](https://adventofcode.com/2026/day/6) | ☆ | ☆ | — |

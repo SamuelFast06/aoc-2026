@@ -1,4 +1,3 @@
-
 import json
 from pathlib import Path
 
@@ -113,7 +112,7 @@ def generate_readme():
             f"(https://adventofcode.com/{year}/day/{day})"
         )
 
-        folder = f"day{day:02d}"
+        folder = f"day{day}"
 
         solution = (
             f"[View solution](./{folder}/)"
