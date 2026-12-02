@@ -1,5 +1,10 @@
 filename = "in.txt"
 
+# get the whole inputfile as one string
+def in_file() -> str:
+    with open(filename) as f:
+        return f.read()
+
 # can also be used as a map of characters since strings can be accesed like arrays
 def in_lines():
     with open(filename) as f:
@@ -25,5 +30,3 @@ def in_block_line_split() -> list[list[str]]:
         lines = [block.split("\n") for block in blocks]
 
         return lines
-
-print(in_block_line_split())
