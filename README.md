@@ -4,8 +4,8 @@
 
 **12 days · 24 stars**
 
-![Stars](https://img.shields.io/badge/Stars-4%2F24-gold)
-![Completed](https://img.shields.io/badge/Completed-2%2F12-green)
+![Stars](https://img.shields.io/badge/Stars-6%2F24-gold)
+![Completed](https://img.shields.io/badge/Completed-3%2F12-green)
 
 [Advent of Code](https://adventofcode.com/2026)
 
@@ -15,15 +15,15 @@
 
 ## Overall Progress
 
-**4 / 24 stars**
+**6 / 24 stars**
 
-`████░░░░░░░░░░░░░░░░░░░░` **16.7%**
+`██████░░░░░░░░░░░░░░░░░░` **25.0%**
 
 ## Advent Calendar
 
 | [01](https://adventofcode.com/2026/day/1) | [02](https://adventofcode.com/2026/day/2) | [03](https://adventofcode.com/2026/day/3) | [04](https://adventofcode.com/2026/day/4) | [05](https://adventofcode.com/2026/day/5) | [06](https://adventofcode.com/2026/day/6) |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-| ★★ | ★★ | ☆☆ | ☆☆ | ☆☆ | ☆☆ |
+| ★★ | ★★ | ★★ | ☆☆ | ☆☆ | ☆☆ |
 
 | [07](https://adventofcode.com/2026/day/7) | [08](https://adventofcode.com/2026/day/8) | [09](https://adventofcode.com/2026/day/9) | [10](https://adventofcode.com/2026/day/10) | [11](https://adventofcode.com/2026/day/11) | [12](https://adventofcode.com/2026/day/12) |
 | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -35,7 +35,7 @@
 |:---|:---:|:---:|:---|
 | [Day 01](https://adventofcode.com/2026/day/1) | ⭐ | ⭐ | [View solution](./day1/) |
 | [Day 02](https://adventofcode.com/2026/day/2) | ⭐ | ⭐ | [View solution](./day2/) |
-| [Day 03](https://adventofcode.com/2026/day/3) | ☆ | ☆ | [View solution](./day3/) |
+| [Day 03](https://adventofcode.com/2026/day/3) | ⭐ | ⭐ | [View solution](./day3/) |
 | [Day 04](https://adventofcode.com/2026/day/4) | ☆ | ☆ | — |
 | [Day 05](https://adventofcode.com/2026/day/5) | ☆ | ☆ | — |
 | [Day 06](https://adventofcode.com/2026/day/6) | ☆ | ☆ | — |
