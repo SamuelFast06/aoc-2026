@@ -1,6 +1,6 @@
 from util.aoc_util import in_lines
 
-lines = in_lines
+lines = in_lines()
 
 height = len(lines)
 width = len(lines[0])
