@@ -154,6 +154,26 @@ def findNodes():
 
     return found
 
+found = findNodes()
 
+s = found[2026]
 
-print(findNodes())
+dx = coords1[0] - found[1][0]
+dy = coords1[1] - found[1][1]
+
+for p in found:
+    found[p] = (found[p][0] + dx, found[p][1] + dy)
+
+#rotate
+center = found[1]
+while found[2] != coords2:    
+    for p in found:        
+        con = (found[p][0] - center[0], found[p][1] - center[1])        
+        rot = (-con[1], con[0])
+        found[p] = (center[0] + rot[0], center[1] + rot[1])
+        print(found[p])    
+
+#flip (not needed for my input :))
+print(found)
+print(dx, dy)
+print(s)
